@@ -1,0 +1,13 @@
+se desea realizar un rograma de apuestas deportivas 
+con cuotas y boletas de pagos ademas de pedir devolucion 
+contando los segundos que se tardo y dependiendo 
+de eso se le devuelve un parte de su dinero ya sea con 
+o sin ganancias utilizando cpp y python y si se puede 
+java 
+
+como agregado con saldo e inicio de sesion 
+y guardar los datos en json xml y cvs 
+
+
+como la primera version voy a empesar con py haciendo 
+una version a grandes rasgos 
